@@ -1,0 +1,1 @@
+Learned Bash scripting concepts, including variables, loops, and conditional statements and Understood pipes and text-processing commands such as grep , sed , and awk. Learned Cron jobs and their use in automating scheduled tasks. and Studied Git commands, branching, merging, rebasing, Pull Requests, and resolving merge conflicts.
